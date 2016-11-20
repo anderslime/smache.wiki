@@ -1,9 +1,10 @@
 Welcome to the Smache documentation
 
-Today, we have for you:
+If you want a quick introduction, see the [README.md](https://github.com/anderslime/smache/blob/master/README.md)
 
-- [An easy introduction to Smache (see README.md)](https://github.com/anderslime/smache/blob/master/README.md)
-- [Setting up Smache in your application](1.-Setting-up-Smache-in-your-application)
-- [Caching a function with MongoDB dependencies](2.-Caching-Walkthrough)
-- Caching the HTML in flask views
-- Known limitations
+For a more detailed introduction, we have for you:
+
+1. [Setting up Smache in your application](1.-Setting-up-Smache-in-your-application)
+2. [Caching a function with MongoDB dependencies](2.-Caching-Walkthrough)
+3. TODO: Caching the HTML in flask views
+4. TODO: Detecting dependencies
