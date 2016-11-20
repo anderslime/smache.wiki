@@ -18,7 +18,8 @@ And since our user's want to compete we have a function `get_user_score` that fi
 ```python
 def user_score(user):
   competitions = user.competitions
-  total_competition_score = [slow_competition_score(competition) for competition in competitions]
+  total_competition_score = \
+    sum([slow_competition_score(competition) for competition in competitions])
   return total_competition_score / len(competitions)
 ```
 
@@ -30,7 +31,8 @@ from smache_cache import smache_cache
 @smache_cache.computed(User)
 def user_score(user):
   competitions = user.competitions
-  total_competition_score = [slow_competition_score(competition) for competition in competitions]
+  total_competition_score = \
+    sum([slow_competition_score(competition) for competition in competitions])
   return total_competition_score / len(competitions)
 ```
 
@@ -43,7 +45,8 @@ from smache_cache import smache_cache
 @smache_cache.computed(User)
 def user_score(user):
   competitions = user.competitions
-  total_competition_score = [slow_competition_score(competition) for competition in competitions]
+  total_competition_score = \
+    sum([slow_competition_score(competition) for competition in competitions])
   return total_competition_score / len(competitions)
 ```
 
