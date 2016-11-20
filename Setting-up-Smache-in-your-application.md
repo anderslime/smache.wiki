@@ -1,0 +1,1 @@
+Smache is based on a single global smache 
