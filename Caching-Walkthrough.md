@@ -50,4 +50,26 @@ def user_score(user):
   return total_competition_score / len(competitions)
 ```
 
+With this declaration, Smache will update the cached values when the user or any of the competitions that is related to the given user are updated. Given that these are the only data used, we would be able to keep every user's score cached and keep it eventual consistent without any other code.
+
+Another optimization we could make would be *to cache each competition score* in order to save CPU on computing all competition score every time any competition is updated. We can do this with smache by splitting the function as following:
+
+```python
+from smache_cache import smache_cache
+
+@smache_cache.relations((Competition, lambda competition: User.objects(competitions=competitions))
+@smache_cache.computed(User)
+def user_score(user):
+  competitions = user.competitions
+  total_competition_score = \
+    sum([cached_competition_score(competition) for competition in competitions])
+  return total_competition_score / len(competitions)
+
+@smache.computed(Competition)
+def cached_competition_score(competition):
+  return slow_competition_score(competition)
+```
+
+This means every competition score is cached and when one competition is updated, we will only call the `slow_competition_score` once for the given competition and use the cached values for the rest. Voila!
+
     
