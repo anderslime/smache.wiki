@@ -7,6 +7,7 @@ from smache import Smache
 smache_cache = Smache()
 ```
 
+
 You can then register cached functions as following:
 
 ```python
@@ -17,3 +18,4 @@ from smache_cache import smache_cache
 def say_hello():
   return 'hello'
 ```
+
