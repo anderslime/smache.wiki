@@ -7,8 +7,11 @@ from smache import Smache
 smache_cache = Smache()
 ```
 
+You can configure smache by passing keyword arguments when instantiating the smache instance. You can see the options in [https://github.com/anderslime/smache/blob/master/smache/options.py](https://github.com/anderslime/smache/blob/master/smache/options.py).
 
-You can then register cached functions as following:
+
+
+This configured smache instance can then be used to register cached functions as following:
 
 ```python
 # your_cool_module.py
