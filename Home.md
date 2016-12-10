@@ -4,7 +4,9 @@ If you want a quick introduction, see the [README.md](https://github.com/andersl
 
 For a more detailed introduction, we have for you:
 
-1. [Setting up Smache in your application](1.-Setting-up-Smache-in-your-application)
-2. [Caching Walkthrough with MongoDB dependencies](2.-Caching-Walkthrough)
-3. TODO: Caching the HTML in flask views
-4. TODO: Detecting dependencies
+1. [Setting up Smache](1.-Setting-up-Smache-in-your-application)
+2. [Smache Walkthrough](2.-Caching-Walkthrough)
+3. [Declaring cached computations](3.-Declaring-cached-computations)
+4. [Caching Flask views](4.-Caching-Flask-Views)
+5. [Ensuring integrity] (5.-Ensuring-Integrity)
+6. [How Smache Works (under the hood)](6.-How-Smache-works)
